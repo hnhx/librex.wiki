@@ -1,4 +1,3 @@
-# Features
 + Ad & JavaScript free
 + Torrent results from popular torrent sites
 + Special queries (e.g.: 2.4 btc to usd)
