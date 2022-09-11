@@ -6,6 +6,7 @@ Your request will be **rejected** if your instance:
 + contains JavaScript
 + contains ads
 + has cloudflare protection
++ doesn't have HTTPS (only applies to clearnet instances)
 
 <br>
 Tor and I2P instances are welcome too!
