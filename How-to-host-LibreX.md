@@ -20,12 +20,6 @@ Change opensearch.xml to point to your domain:
 sed -i 's/http:\/\/localhost/https:\/\/your.domain/g' opensearch.xml
 ```
 
-To keep LibreX up to date enable the LibreX systemd service:
-```
-cp librex_updater.service /etc/systemd/system/
-systemctl enable --now librex_updater # edit the service file before you enable it
-```
-
 Example nginx config:
 ```
 server {
