@@ -8,7 +8,7 @@ Clone LibreX:
 git clone https://github.com/hnhx/librex.git
 ```
 
-Make sure that the config and the opensearch file won't change when you do git pull:
+Rename the config and opensearch file
 ```
 cd librex
 mv config.php.example config.php
