@@ -4,7 +4,7 @@ Example API request: `.../api.php?q=gentoo&p=2&type=0`
 + `q` is the search query
 + `p` is the page (first page is `0`)
 + `t` is the search type
-  + `0` = text
+  + `0` = general
   + `1` = image
   + `2` = video
   + `3` = torrent
@@ -12,7 +12,7 @@ Example API request: `.../api.php?q=gentoo&p=2&type=0`
 
 The API supports both POST and GET requests.
 
-Example result for text search:
+Example result for general search:
 ```
 [
 ...
