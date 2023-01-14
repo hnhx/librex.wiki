@@ -3,7 +3,7 @@ Example API request: `.../api.php?q=gentoo&p=2&type=0`
 
 + `q` is the search query
 + `p` is the page (first page is `0`)
-+ `type` is the search type
++ `t` is the search type
   + `0` = text
   + `1` = image
   + `2` = video
