@@ -1,9 +1,9 @@
-Install the packages:
+Install the packages
 ```
 sudo apt install php php-fpm php-dom php-curl nginx
 ```
 
-Clone LibreX:
+Clone LibreX
 ```
 git clone https://github.com/hnhx/librex.git
 ```
@@ -15,12 +15,12 @@ mv config.php.example config.php
 mv opensearch.xml.example opensearch.xml
 ```
 
-Change opensearch.xml to point to your domain:
+Change opensearch.xml to point to your domain
 ```
 sed -i 's/http:\/\/localhost/https:\/\/your.domain/g' opensearch.xml
 ```
 
-Example nginx config:
+Example nginx config
 ```
 server {
         listen 80;
