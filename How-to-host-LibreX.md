@@ -32,14 +32,14 @@ server {
 
         location ~ \.php$ {
                include snippets/fastcgi-php.conf;
-               fastcgi_pass unix:/run/php/php7.4-fpm.sock;
+               fastcgi_pass unix:/run/php/php-fpm.sock;
         }
 }
 ```
 
 Start the php-fpm and the nginx systemd service
 ```
-sudo systemctl enable --now php7.4-fpm nginx # replace the php version if its needed
+sudo systemctl enable --now php-fpm nginx
 ```
 
 Now LibreX should be running!
