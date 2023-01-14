@@ -8,6 +8,7 @@ Example API request: `.../api.php?q=gentoo&p=2&type=0`
   + `1` = image
   + `2` = video
   + `3` = torrent
+  + `4` = tor
 
 The API supports both POST and GET requests.
 
