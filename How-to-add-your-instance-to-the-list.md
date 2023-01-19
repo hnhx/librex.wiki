@@ -1,4 +1,6 @@
-If you wish to get your instance added create an issue with the `new instance` label and this information:
+The fastest way to add your instance to the list is to create a pull request. Add your instance to the `README.md` and `instances.json` files.
+
+If you don't want to make a PR you can also create an issue with the `new instance` label and this information:
 + the URL of your instance
 + the country where your instance is being hosted from
 
