@@ -1,5 +1,6 @@
 These instructions are for Debian GNU/Linux but it should be similar on all GNU/Linux distros and *BSD systems.
 
+<br>
 
 Install the packages
 ```
