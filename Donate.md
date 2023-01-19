@@ -3,3 +3,6 @@
 
 ### Monero (XMR)
 ```41dGQr9EwZBfYBY3fibTtJZYfssfRuzJZDSVDeneoVcgckehK3BiLxAV4FvEVJiVqdiW996zvMxhFB8G8ot9nBFqQ84VkuC```
+
+### Liberapay
+https://en.liberapay.com/hnhx/donate
