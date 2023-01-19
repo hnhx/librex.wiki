@@ -1,5 +1,6 @@
+You can get the list of instances by making a request to: `.../instances.json`
 
-Example API request: `.../api.php?q=gentoo&p=2&type=0`
+You can search on LibreX this way: `.../api.php?q=gentoo&p=2&type=0`
 
 + `q` is the search query
 + `p` is the page (first page is `0`)
@@ -25,3 +26,5 @@ Example result for general search:
 ...
 ]
 ```
+
+(Replace `...` with the URL of any LibreX instance)
