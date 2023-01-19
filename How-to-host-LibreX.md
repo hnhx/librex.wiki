@@ -4,7 +4,7 @@ These instructions are for Debian GNU/Linux but it should be similar on all GNU/
 
 Install the packages
 ```
-sudo apt install php php-fpm php-dom php-curl nginx
+sudo apt install php php-fpm php-dom php-curl nginx git
 ```
 
 Clone LibreX
