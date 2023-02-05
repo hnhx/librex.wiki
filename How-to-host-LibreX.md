@@ -21,7 +21,7 @@ mv opensearch.xml.example opensearch.xml
 
 Change opensearch.xml to point to your domain
 ```
-sed -i 's/http:\/\/localhost/https:\/\/your.domain/g' opensearch.xml
+sed -i 's/http:\/\/localhost:80/https:\/\/your.domain/g' opensearch.xml
 ```
 
 Example nginx config
@@ -38,6 +38,17 @@ server {
                include snippets/fastcgi-php.conf;
                fastcgi_pass unix:/run/php/php-fpm.sock;
         }
+}
+```
+
+Remove the .php extension (optional)
+```
+location / {
+       try_files $uri $uri/ @extensionless-php;
+}
+
+location @extensionless-php {
+       rewrite ^(.*)$ $1.php last;
 }
 ```
 
