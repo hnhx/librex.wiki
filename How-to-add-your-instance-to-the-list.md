@@ -9,6 +9,7 @@ Your request will be **rejected** if your instance:
 + contains ads
 + has cloudflare protection
 + blocks Tor/VPN/Proxy connections
++ removes the default donation options
 + doesn't have HTTPS (only applies to clearnet instances)
 
 <br>
